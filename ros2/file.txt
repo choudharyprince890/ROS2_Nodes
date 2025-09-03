@@ -1,0 +1,6 @@
+------------------ uninstall intial setup-----------------------
+sudo apt remove --purge ros-humble-*
+sudo rm -rf /opt/ros/humble
+sudo rm /etc/apt/sources.list.d/ros2.list
+sudo rm /usr/share/keyrings/ros-archive-keyring.gpg
+sudo apt autoremove
